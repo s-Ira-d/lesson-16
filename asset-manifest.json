@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/lesson-16/static/css/main.f855e6bc.css",
+    "main.js": "/lesson-16/static/js/main.bddb5125.js",
+    "index.html": "/lesson-16/index.html",
+    "main.f855e6bc.css.map": "/lesson-16/static/css/main.f855e6bc.css.map",
+    "main.bddb5125.js.map": "/lesson-16/static/js/main.bddb5125.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.bddb5125.js"
+  ]
+}
